@@ -1,0 +1,47 @@
+﻿[
+    {
+        "id": 1,
+        "title": "Subnautica",
+        "genres": ["Survival", "Adventure"],
+        "description": "Explore an alien underwater world, gather resources, craft equipment and survive dangerous sea creatures.",
+        "mechanics": ["Exploration", "Crafting", "Survival", "Base Building"],
+        "mood": ["Mysterious", "Atmospheric", "Isolated"],
+        "platforms": ["PC", "PlayStation", "Xbox", "Nintendo Switch"]
+    },
+    {
+        "id": 2,
+        "title": "The Witcher 3: Wild Hunt",
+        "genres": ["RPG", "Action", "Adventure"],
+        "description": "Explore a vast fantasy world, complete quests, hunt monsters and experience a story-driven adventure.",
+        "mechanics": ["Exploration", "Combat", "Questing", "Character Progression"],
+        "mood": ["Dark", "Immersive", "Atmospheric"],
+        "platforms": ["PC", "PlayStation", "Xbox", "Nintendo Switch"]
+    },
+    {
+        "id": 3,
+        "title": "Minecraft",
+        "genres": ["Sandbox", "Survival"],
+        "description": "Explore procedurally generated worlds, collect resources, build structures and survive in an open environment.",
+        "mechanics": ["Crafting", "Exploration", "Building", "Survival"],
+        "mood": ["Relaxing", "Creative", "Adventurous"],
+        "platforms": ["PC", "PlayStation", "Xbox", "Nintendo Switch", "Mobile"]
+    },
+    {
+        "id": 4,
+        "title": "Stardew Valley",
+        "genres": ["Simulation", "RPG"],
+        "description": "Build a farm, grow crops, form relationships, explore caves and create a peaceful countryside life.",
+        "mechanics": ["Farming", "Crafting", "Exploration", "Social Simulation"],
+        "mood": ["Relaxing", "Cozy", "Wholesome"],
+        "platforms": ["PC", "PlayStation", "Xbox", "Nintendo Switch", "Mobile"]
+    },
+    {
+        "id": 5,
+        "title": "No Man's Sky",
+        "genres": ["Adventure", "Survival", "Exploration"],
+        "description": "Travel across a procedurally generated universe, discover planets, gather resources and build bases.",
+        "mechanics": ["Space Exploration", "Survival", "Crafting", "Base Building"],
+        "mood": ["Mysterious", "Immersive", "Adventurous"],
+        "platforms": ["PC", "PlayStation", "Xbox", "Nintendo Switch"]
+    }
+]
