@@ -1,47 +1,3116 @@
-﻿[
-    {
-        "id": 1,
-        "title": "Subnautica",
-        "genres": ["Survival", "Adventure"],
-        "description": "Explore an alien underwater world, gather resources, craft equipment and survive dangerous sea creatures.",
-        "mechanics": ["Exploration", "Crafting", "Survival", "Base Building"],
-        "mood": ["Mysterious", "Atmospheric", "Isolated"],
-        "platforms": ["PC", "PlayStation", "Xbox", "Nintendo Switch"]
-    },
-    {
-        "id": 2,
-        "title": "The Witcher 3: Wild Hunt",
-        "genres": ["RPG", "Action", "Adventure"],
-        "description": "Explore a vast fantasy world, complete quests, hunt monsters and experience a story-driven adventure.",
-        "mechanics": ["Exploration", "Combat", "Questing", "Character Progression"],
-        "mood": ["Dark", "Immersive", "Atmospheric"],
-        "platforms": ["PC", "PlayStation", "Xbox", "Nintendo Switch"]
-    },
-    {
-        "id": 3,
-        "title": "Minecraft",
-        "genres": ["Sandbox", "Survival"],
-        "description": "Explore procedurally generated worlds, collect resources, build structures and survive in an open environment.",
-        "mechanics": ["Crafting", "Exploration", "Building", "Survival"],
-        "mood": ["Relaxing", "Creative", "Adventurous"],
-        "platforms": ["PC", "PlayStation", "Xbox", "Nintendo Switch", "Mobile"]
-    },
-    {
-        "id": 4,
-        "title": "Stardew Valley",
-        "genres": ["Simulation", "RPG"],
-        "description": "Build a farm, grow crops, form relationships, explore caves and create a peaceful countryside life.",
-        "mechanics": ["Farming", "Crafting", "Exploration", "Social Simulation"],
-        "mood": ["Relaxing", "Cozy", "Wholesome"],
-        "platforms": ["PC", "PlayStation", "Xbox", "Nintendo Switch", "Mobile"]
-    },
-    {
-        "id": 5,
-        "title": "No Man's Sky",
-        "genres": ["Adventure", "Survival", "Exploration"],
-        "description": "Travel across a procedurally generated universe, discover planets, gather resources and build bases.",
-        "mechanics": ["Space Exploration", "Survival", "Crafting", "Base Building"],
-        "mood": ["Mysterious", "Immersive", "Adventurous"],
-        "platforms": ["PC", "PlayStation", "Xbox", "Nintendo Switch"]
-    }
+[
+  {
+    "id": 1,
+    "title": "Subnautica",
+    "genres": [
+      "Survival",
+      "Adventure",
+      "Open World"
+    ],
+    "description": "Explore an alien underwater planet, gather resources, craft equipment and uncover the mysteries of a vast ocean.",
+    "mechanics": [
+      "Underwater Exploration",
+      "Crafting",
+      "Resource Gathering",
+      "Base Building",
+      "Survival"
+    ],
+    "mood": [
+      "Mysterious",
+      "Atmospheric",
+      "Isolated"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/264710/",
+    "steam_app_id": 264710,
+    "release_year": 2018
+  },
+  {
+    "id": 2,
+    "title": "The Witcher 3: Wild Hunt",
+    "genres": [
+      "RPG",
+      "Open World",
+      "Fantasy"
+    ],
+    "description": "Play as a monster hunter travelling through a rich fantasy world filled with quests, political conflicts and memorable characters.",
+    "mechanics": [
+      "Exploration",
+      "Combat",
+      "Questing",
+      "Character Progression",
+      "Story Choices"
+    ],
+    "mood": [
+      "Epic",
+      "Dark",
+      "Immersive"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Minecraft",
+    "genres": [
+      "Sandbox",
+      "Survival",
+      "Adventure"
+    ],
+    "description": "Explore procedurally generated worlds, gather materials, build structures and survive in a block-based universe.",
+    "mechanics": [
+      "Exploration",
+      "Crafting",
+      "Building",
+      "Resource Gathering",
+      "Survival"
+    ],
+    "mood": [
+      "Creative",
+      "Relaxing",
+      "Adventurous"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch",
+      "Mobile"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Stardew Valley",
+    "genres": [
+      "Simulation",
+      "Farming",
+      "RPG"
+    ],
+    "description": "Build a farm, grow crops, raise animals, develop friendships and explore a charming countryside town.",
+    "mechanics": [
+      "Farming",
+      "Fishing",
+      "Crafting",
+      "Mining",
+      "Social Simulation"
+    ],
+    "mood": [
+      "Cozy",
+      "Peaceful",
+      "Nostalgic"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch",
+      "Mobile"
+    ],
+    "store_url": "https://store.steampowered.com/app/413150/",
+    "steam_app_id": 413150,
+    "release_year": 2016
+  },
+  {
+    "id": 5,
+    "title": "No Man's Sky",
+    "genres": [
+      "Open World",
+      "Survival",
+      "Sci-Fi"
+    ],
+    "description": "Explore a procedurally generated universe filled with planets, alien life, space travel and resource-rich environments.",
+    "mechanics": [
+      "Space Exploration",
+      "Crafting",
+      "Base Building",
+      "Resource Gathering",
+      "Trading"
+    ],
+    "mood": [
+      "Wonder-filled",
+      "Mysterious",
+      "Adventurous"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/275850/",
+    "steam_app_id": 275850,
+    "release_year": 2016
+  },
+  {
+    "id": 6,
+    "title": "Terraria",
+    "genres": [
+      "Sandbox",
+      "Survival",
+      "Action-Adventure"
+    ],
+    "description": "Explore a procedurally generated world, discover treasures, fight enemies and build elaborate structures.",
+    "mechanics": [
+      "Exploration",
+      "Crafting",
+      "Building",
+      "Combat",
+      "Resource Gathering"
+    ],
+    "mood": [
+      "Adventurous",
+      "Creative",
+      "Mysterious"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch",
+      "Mobile"
+    ],
+    "store_url": "https://store.steampowered.com/app/105600/",
+    "steam_app_id": 105600,
+    "release_year": 2011
+  },
+  {
+    "id": 7,
+    "title": "Valheim",
+    "genres": [
+      "Survival",
+      "Open World",
+      "Action"
+    ],
+    "description": "Survive in a Norse-inspired world filled with dangerous creatures, ancient forests and mythical bosses.",
+    "mechanics": [
+      "Exploration",
+      "Crafting",
+      "Building",
+      "Combat",
+      "Resource Gathering"
+    ],
+    "mood": [
+      "Mysterious",
+      "Atmospheric",
+      "Challenging"
+    ],
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "store_url": "https://store.steampowered.com/app/892970/",
+    "steam_app_id": 892970,
+    "release_year": 2026
+  },
+  {
+    "id": 8,
+    "title": "Grounded",
+    "genres": [
+      "Survival",
+      "Adventure",
+      "Action"
+    ],
+    "description": "Explore a backyard from the perspective of a tiny person and survive against oversized insects.",
+    "mechanics": [
+      "Exploration",
+      "Crafting",
+      "Base Building",
+      "Combat",
+      "Survival"
+    ],
+    "mood": [
+      "Adventurous",
+      "Playful",
+      "Suspenseful"
+    ],
+    "platforms": [
+      "PC",
+      "Xbox",
+      "PlayStation",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/962130/",
+    "steam_app_id": 962130,
+    "release_year": 2022
+  },
+  {
+    "id": 9,
+    "title": "Raft",
+    "genres": [
+      "Survival",
+      "Adventure",
+      "Simulation"
+    ],
+    "description": "Survive on a small raft in a vast ocean by collecting floating resources, expanding your raft and exploring islands.",
+    "mechanics": [
+      "Exploration",
+      "Crafting",
+      "Building",
+      "Fishing",
+      "Resource Gathering"
+    ],
+    "mood": [
+      "Relaxing",
+      "Isolated",
+      "Adventurous"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "store_url": "https://store.steampowered.com/app/648800/",
+    "steam_app_id": 648800,
+    "release_year": 2022
+  },
+  {
+    "id": 10,
+    "title": "The Forest",
+    "genres": [
+      "Survival Horror",
+      "Open World",
+      "Adventure"
+    ],
+    "description": "Stranded in a mysterious forest after a plane crash, search for your missing son while surviving hostile inhabitants.",
+    "mechanics": [
+      "Exploration",
+      "Crafting",
+      "Base Building",
+      "Combat",
+      "Survival"
+    ],
+    "mood": [
+      "Dark",
+      "Tense",
+      "Mysterious"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "store_url": "https://store.steampowered.com/app/242760/",
+    "steam_app_id": 242760,
+    "release_year": 2018
+  },
+  {
+    "id": 11,
+    "title": "Don't Starve",
+    "genres": [
+      "Survival",
+      "Adventure",
+      "Simulation"
+    ],
+    "description": "Survive in a strange wilderness filled with unusual creatures, dangerous seasons and hidden secrets.",
+    "mechanics": [
+      "Resource Gathering",
+      "Crafting",
+      "Exploration",
+      "Survival",
+      "Base Building"
+    ],
+    "mood": [
+      "Eerie",
+      "Whimsical",
+      "Challenging"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch",
+      "Mobile"
+    ],
+    "store_url": "https://store.steampowered.com/app/219740/",
+    "steam_app_id": 219740,
+    "release_year": 2013
+  },
+  {
+    "id": 12,
+    "title": "Hades",
+    "genres": [
+      "Roguelike",
+      "Action",
+      "RPG"
+    ],
+    "description": "Fight your way out of the Greek underworld using powerful weapons and abilities while uncovering a mythological story.",
+    "mechanics": [
+      "Combat",
+      "Character Progression",
+      "Dungeon Crawling",
+      "Storytelling"
+    ],
+    "mood": [
+      "Intense",
+      "Mythological",
+      "Energetic"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/1145360/",
+    "steam_app_id": 1145360,
+    "release_year": 2020
+  },
+  {
+    "id": 13,
+    "title": "Hollow Knight",
+    "genres": [
+      "Metroidvania",
+      "Action-Adventure",
+      "Platformer"
+    ],
+    "description": "Explore a hand-drawn underground kingdom filled with forgotten civilizations, challenging enemies and secrets.",
+    "mechanics": [
+      "Exploration",
+      "Combat",
+      "Platforming",
+      "Boss Battles"
+    ],
+    "mood": [
+      "Melancholic",
+      "Mysterious",
+      "Atmospheric"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/367520/",
+    "steam_app_id": 367520,
+    "release_year": 2017
+  },
+  {
+    "id": 14,
+    "title": "Ori and the Will of the Wisps",
+    "genres": [
+      "Platformer",
+      "Adventure",
+      "Metroidvania"
+    ],
+    "description": "Journey through a magical forest, solving environmental puzzles and overcoming challenges in a beautiful world.",
+    "mechanics": [
+      "Exploration",
+      "Platforming",
+      "Puzzle Solving",
+      "Combat"
+    ],
+    "mood": [
+      "Emotional",
+      "Magical",
+      "Beautiful"
+    ],
+    "platforms": [
+      "PC",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/1057090/",
+    "steam_app_id": 1057090,
+    "release_year": 2020
+  },
+  {
+    "id": 15,
+    "title": "Elden Ring",
+    "genres": [
+      "Action RPG",
+      "Open World",
+      "Fantasy"
+    ],
+    "description": "Explore the vast Lands Between, uncover ancient mysteries and challenge powerful enemies in a dark fantasy world.",
+    "mechanics": [
+      "Exploration",
+      "Combat",
+      "Character Building",
+      "Boss Battles"
+    ],
+    "mood": [
+      "Dark",
+      "Epic",
+      "Mysterious"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "store_url": "https://store.steampowered.com/app/1245620/",
+    "steam_app_id": 1245620,
+    "release_year": 2022
+  },
+  {
+    "id": 16,
+    "title": "Skyrim",
+    "genres": [
+      "Open World",
+      "Action RPG",
+      "Fantasy"
+    ],
+    "description": "Travel across a vast fantasy province filled with ancient ruins, dragons, quests and opportunities for adventure.",
+    "mechanics": [
+      "Exploration",
+      "Combat",
+      "Character Customization",
+      "Questing"
+    ],
+    "mood": [
+      "Epic",
+      "Adventurous",
+      "Immersive"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Red Dead Redemption 2",
+    "genres": [
+      "Open World",
+      "Action-Adventure",
+      "Western"
+    ],
+    "description": "Experience the life of an outlaw in a detailed world featuring wilderness exploration and a cinematic story.",
+    "mechanics": [
+      "Exploration",
+      "Hunting",
+      "Combat",
+      "Story Choices",
+      "Horse Riding"
+    ],
+    "mood": [
+      "Cinematic",
+      "Emotional",
+      "Immersive"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "store_url": "https://store.steampowered.com/app/1174180/",
+    "steam_app_id": 1174180,
+    "release_year": 2019
+  },
+  {
+    "id": 18,
+    "title": "The Legend of Zelda: Breath of the Wild",
+    "genres": [
+      "Open World",
+      "Action-Adventure",
+      "Fantasy"
+    ],
+    "description": "Explore a vast kingdom, solve environmental puzzles and experiment with creative ways to overcome challenges.",
+    "mechanics": [
+      "Exploration",
+      "Puzzle Solving",
+      "Combat",
+      "Climbing",
+      "Cooking"
+    ],
+    "mood": [
+      "Wonder-filled",
+      "Peaceful",
+      "Adventurous"
+    ],
+    "platforms": [
+      "Nintendo Switch",
+      "Wii U"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Cyberpunk 2077",
+    "genres": [
+      "Open World",
+      "Action RPG",
+      "Sci-Fi"
+    ],
+    "description": "Explore Night City, a futuristic metropolis filled with technology, rival factions and branching quests.",
+    "mechanics": [
+      "Exploration",
+      "Combat",
+      "Character Customization",
+      "Hacking",
+      "Story Choices"
+    ],
+    "mood": [
+      "Futuristic",
+      "Dark",
+      "Immersive"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "store_url": "https://store.steampowered.com/app/1091500/",
+    "steam_app_id": 1091500,
+    "release_year": 2020
+  },
+  {
+    "id": 20,
+    "title": "Portal 2",
+    "genres": [
+      "Puzzle",
+      "Sci-Fi",
+      "Adventure"
+    ],
+    "description": "Solve complex physics-based puzzles using a portal device while navigating a mysterious experimental facility.",
+    "mechanics": [
+      "Puzzle Solving",
+      "Physics Manipulation",
+      "Exploration",
+      "Problem Solving"
+    ],
+    "mood": [
+      "Clever",
+      "Humorous",
+      "Mysterious"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "store_url": "https://store.steampowered.com/app/620/",
+    "steam_app_id": 620,
+    "release_year": 2011
+  },
+  {
+    "id": 21,
+    "title": "Outer Wilds",
+    "genres": [
+      "Exploration",
+      "Adventure",
+      "Mystery"
+    ],
+    "description": "Explore a handcrafted solar system trapped in a time loop and uncover the secrets of an ancient civilization.",
+    "mechanics": [
+      "Exploration",
+      "Investigation",
+      "Puzzle Solving",
+      "Discovery"
+    ],
+    "mood": [
+      "Mysterious",
+      "Wonder-filled",
+      "Melancholic"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/753640/",
+    "steam_app_id": 753640,
+    "release_year": 2020
+  },
+  {
+    "id": 22,
+    "title": "Firewatch",
+    "genres": [
+      "Adventure",
+      "Narrative",
+      "Mystery"
+    ],
+    "description": "Play as a fire lookout in a remote wilderness and uncover strange events through exploration and radio conversations.",
+    "mechanics": [
+      "Exploration",
+      "Dialogue Choices",
+      "Investigation",
+      "Storytelling"
+    ],
+    "mood": [
+      "Atmospheric",
+      "Isolated",
+      "Suspenseful"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/383870/",
+    "steam_app_id": 383870,
+    "release_year": 2016
+  },
+  {
+    "id": 23,
+    "title": "Life is Strange",
+    "genres": [
+      "Narrative",
+      "Adventure",
+      "Drama"
+    ],
+    "description": "Follow a teenager who discovers the ability to rewind time and must navigate friendships and a mysterious disappearance.",
+    "mechanics": [
+      "Dialogue Choices",
+      "Time Manipulation",
+      "Investigation",
+      "Story Choices"
+    ],
+    "mood": [
+      "Emotional",
+      "Nostalgic",
+      "Mysterious"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Slime Rancher",
+    "genres": [
+      "Simulation",
+      "Adventure",
+      "Sandbox"
+    ],
+    "description": "Manage a colourful ranch on a distant planet by collecting slimes, growing food and exploring unfamiliar environments.",
+    "mechanics": [
+      "Exploration",
+      "Resource Gathering",
+      "Farming",
+      "Ranch Management"
+    ],
+    "mood": [
+      "Cozy",
+      "Colourful",
+      "Whimsical"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/433340/",
+    "steam_app_id": 433340,
+    "release_year": 2017
+  },
+  {
+    "id": 25,
+    "title": "Dave the Diver",
+    "genres": [
+      "Adventure",
+      "Simulation",
+      "Management"
+    ],
+    "description": "Explore an underwater ecosystem during the day and manage a sushi restaurant at night.",
+    "mechanics": [
+      "Underwater Exploration",
+      "Fishing",
+      "Restaurant Management",
+      "Resource Gathering"
+    ],
+    "mood": [
+      "Relaxing",
+      "Humorous",
+      "Adventurous"
+    ],
+    "platforms": [
+      "PC",
+      "Nintendo Switch",
+      "PlayStation"
+    ],
+    "store_url": "https://store.steampowered.com/app/1868140/",
+    "steam_app_id": 1868140,
+    "release_year": 2023
+  },
+  {
+    "id": 26,
+    "title": "Animal Crossing: New Horizons",
+    "genres": [
+      "Life Simulation",
+      "Social Simulation",
+      "Sandbox"
+    ],
+    "description": "Create a peaceful island home, decorate your surroundings, collect items and build relationships with animal villagers.",
+    "mechanics": [
+      "Decorating",
+      "Fishing",
+      "Bug Collecting",
+      "Crafting",
+      "Social Simulation"
+    ],
+    "mood": [
+      "Cozy",
+      "Peaceful",
+      "Wholesome"
+    ],
+    "platforms": [
+      "Nintendo Switch"
+    ]
+  },
+  {
+    "id": 27,
+    "title": "Spiritfarer",
+    "genres": [
+      "Management",
+      "Adventure",
+      "Indie"
+    ],
+    "description": "Help spirits move on to the afterlife by managing a boat, gathering resources and building meaningful relationships.",
+    "mechanics": [
+      "Crafting",
+      "Building",
+      "Farming",
+      "Exploration",
+      "Management"
+    ],
+    "mood": [
+      "Emotional",
+      "Peaceful",
+      "Melancholic"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ]
+  },
+  {
+    "id": 28,
+    "title": "A Short Hike",
+    "genres": [
+      "Adventure",
+      "Exploration",
+      "Indie"
+    ],
+    "description": "Explore a charming mountain island, meet friendly characters and hike towards a scenic summit.",
+    "mechanics": [
+      "Exploration",
+      "Climbing",
+      "Fishing",
+      "Discovery"
+    ],
+    "mood": [
+      "Peaceful",
+      "Wholesome",
+      "Relaxing"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/1055540/",
+    "steam_app_id": 1055540,
+    "release_year": 2019
+  },
+  {
+    "id": 29,
+    "title": "Unpacking",
+    "genres": [
+      "Puzzle",
+      "Simulation",
+      "Indie"
+    ],
+    "description": "Unpack belongings and arrange them in different homes while gradually discovering the story of a person's life.",
+    "mechanics": [
+      "Organization",
+      "Puzzle Solving",
+      "Decorating",
+      "Environmental Storytelling"
+    ],
+    "mood": [
+      "Cozy",
+      "Nostalgic",
+      "Reflective"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch",
+      "Mobile"
+    ],
+    "store_url": "https://store.steampowered.com/app/1135690/",
+    "steam_app_id": 1135690,
+    "release_year": 2021
+  },
+  {
+    "id": 30,
+    "title": "Dorfromantik",
+    "genres": [
+      "Puzzle",
+      "Strategy",
+      "Casual"
+    ],
+    "description": "Build a peaceful landscape by placing hexagonal tiles to create forests, villages, rivers and fields.",
+    "mechanics": [
+      "Tile Placement",
+      "Strategy",
+      "Planning",
+      "Puzzle Solving"
+    ],
+    "mood": [
+      "Relaxing",
+      "Peaceful",
+      "Creative"
+    ],
+    "platforms": [
+      "PC",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/1455840/",
+    "steam_app_id": 1455840,
+    "release_year": 2022
+  },
+  {
+    "id": 31,
+    "title": "The Sims 4",
+    "genres": [
+      "Life Simulation",
+      "Sandbox",
+      "Social Simulation"
+    ],
+    "description": "Create characters, build homes and control everyday lives filled with relationships, careers and personal stories.",
+    "mechanics": [
+      "Character Creation",
+      "Building",
+      "Social Simulation",
+      "Storytelling"
+    ],
+    "mood": [
+      "Creative",
+      "Relaxing",
+      "Playful"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "store_url": "https://store.steampowered.com/app/1222670/",
+    "steam_app_id": 1222670,
+    "release_year": 2020
+  },
+  {
+    "id": 32,
+    "title": "House Flipper",
+    "genres": [
+      "Simulation",
+      "Casual",
+      "Management"
+    ],
+    "description": "Buy neglected properties, renovate rooms, decorate interiors and turn houses into attractive homes.",
+    "mechanics": [
+      "Renovation",
+      "Cleaning",
+      "Decorating",
+      "Management"
+    ],
+    "mood": [
+      "Relaxing",
+      "Creative",
+      "Satisfying"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/613100/",
+    "steam_app_id": 613100,
+    "release_year": 2018
+  },
+  {
+    "id": 33,
+    "title": "PowerWash Simulator",
+    "genres": [
+      "Simulation",
+      "Casual",
+      "Indie"
+    ],
+    "description": "Clean increasingly unusual environments using powerful washing equipment and restore objects to their original condition.",
+    "mechanics": [
+      "Cleaning",
+      "Equipment Upgrades",
+      "Task Completion",
+      "Exploration"
+    ],
+    "mood": [
+      "Relaxing",
+      "Satisfying",
+      "Peaceful"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/1290000/",
+    "steam_app_id": 1290000,
+    "release_year": 2022
+  },
+  {
+    "id": 34,
+    "title": "Dinkum",
+    "genres": [
+      "Life Simulation",
+      "Survival",
+      "Sandbox"
+    ],
+    "description": "Build a settlement on an Australian-inspired island by farming, fishing, hunting and gathering resources.",
+    "mechanics": [
+      "Farming",
+      "Fishing",
+      "Building",
+      "Crafting",
+      "Exploration"
+    ],
+    "mood": [
+      "Cozy",
+      "Adventurous",
+      "Relaxing"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "store_url": "https://store.steampowered.com/app/1062520/",
+    "steam_app_id": 1062520,
+    "release_year": 2025
+  },
+  {
+    "id": 35,
+    "title": "My Time at Sandrock",
+    "genres": [
+      "Life Simulation",
+      "RPG",
+      "Crafting"
+    ],
+    "description": "Become a builder in a desert town, gather materials, complete commissions and develop relationships with residents.",
+    "mechanics": [
+      "Crafting",
+      "Building",
+      "Mining",
+      "Farming",
+      "Social Simulation"
+    ],
+    "mood": [
+      "Cozy",
+      "Adventurous",
+      "Wholesome"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/1084600/",
+    "steam_app_id": 1084600,
+    "release_year": 2023
+  },
+  {
+    "id": 36,
+    "title": "Roots of Pacha",
+    "genres": [
+      "Farming Simulation",
+      "RPG",
+      "Indie"
+    ],
+    "description": "Develop a prehistoric village by farming, discovering inventions and building relationships within a stone-age community.",
+    "mechanics": [
+      "Farming",
+      "Fishing",
+      "Crafting",
+      "Exploration",
+      "Community Building"
+    ],
+    "mood": [
+      "Cozy",
+      "Peaceful",
+      "Wholesome"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/1245560/",
+    "steam_app_id": 1245560,
+    "release_year": 2023
+  },
+  {
+    "id": 37,
+    "title": "Sun Haven",
+    "genres": [
+      "Farming Simulation",
+      "RPG",
+      "Fantasy"
+    ],
+    "description": "Build a farm in a magical world, explore fantasy regions, fight monsters and develop relationships.",
+    "mechanics": [
+      "Farming",
+      "Magic",
+      "Combat",
+      "Crafting",
+      "Exploration"
+    ],
+    "mood": [
+      "Cozy",
+      "Magical",
+      "Adventurous"
+    ],
+    "platforms": [
+      "PC",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/1432860/",
+    "steam_app_id": 1432860,
+    "release_year": 2023
+  },
+  {
+    "id": 38,
+    "title": "Moonlighter",
+    "genres": [
+      "Action RPG",
+      "Roguelike",
+      "Simulation"
+    ],
+    "description": "Run a shop by day and explore dangerous dungeons by night to collect treasures and sell them to customers.",
+    "mechanics": [
+      "Dungeon Crawling",
+      "Combat",
+      "Shop Management",
+      "Resource Gathering"
+    ],
+    "mood": [
+      "Adventurous",
+      "Mysterious",
+      "Rewarding"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/606150/",
+    "steam_app_id": 606150,
+    "release_year": 2018
+  },
+  {
+    "id": 39,
+    "title": "Cult of the Lamb",
+    "genres": [
+      "Roguelike",
+      "Action",
+      "Management"
+    ],
+    "description": "Build and manage a cult of woodland followers while exploring dangerous regions and defeating rival leaders.",
+    "mechanics": [
+      "Combat",
+      "Base Building",
+      "Resource Management",
+      "Dungeon Crawling"
+    ],
+    "mood": [
+      "Dark",
+      "Whimsical",
+      "Unusual"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/1313140/",
+    "steam_app_id": 1313140,
+    "release_year": 2022
+  },
+  {
+    "id": 40,
+    "title": "Dead Cells",
+    "genres": [
+      "Roguelike",
+      "Action",
+      "Platformer"
+    ],
+    "description": "Fight through a constantly changing castle using responsive combat, varied weapons and permanent progression.",
+    "mechanics": [
+      "Combat",
+      "Platforming",
+      "Exploration",
+      "Character Progression"
+    ],
+    "mood": [
+      "Intense",
+      "Challenging",
+      "Fast-paced"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch",
+      "Mobile"
+    ],
+    "store_url": "https://store.steampowered.com/app/588650/",
+    "steam_app_id": 588650,
+    "release_year": 2018
+  },
+  {
+    "id": 41,
+    "title": "Risk of Rain 2",
+    "genres": [
+      "Roguelike",
+      "Action",
+      "Shooter"
+    ],
+    "description": "Survive increasingly difficult alien environments by collecting items and fighting waves of dangerous creatures.",
+    "mechanics": [
+      "Combat",
+      "Loot Collection",
+      "Cooperative Play",
+      "Survival"
+    ],
+    "mood": [
+      "Chaotic",
+      "Intense",
+      "Adventurous"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/632360/",
+    "steam_app_id": 632360,
+    "release_year": 2020
+  },
+  {
+    "id": 42,
+    "title": "Enter the Gungeon",
+    "genres": [
+      "Roguelike",
+      "Bullet Hell",
+      "Action"
+    ],
+    "description": "Explore a dangerous underground dungeon filled with unusual weapons, enemies and bullet-heavy encounters.",
+    "mechanics": [
+      "Dungeon Crawling",
+      "Shooting",
+      "Loot Collection",
+      "Boss Battles"
+    ],
+    "mood": [
+      "Chaotic",
+      "Humorous",
+      "Challenging"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/311690/",
+    "steam_app_id": 311690,
+    "release_year": 2016
+  },
+  {
+    "id": 43,
+    "title": "Vampire Survivors",
+    "genres": [
+      "Roguelike",
+      "Action",
+      "Casual"
+    ],
+    "description": "Survive overwhelming waves of enemies using automatically attacking weapons and powerful combinations of upgrades.",
+    "mechanics": [
+      "Combat",
+      "Character Progression",
+      "Survival",
+      "Upgrade Selection"
+    ],
+    "mood": [
+      "Chaotic",
+      "Addictive",
+      "Intense"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch",
+      "Mobile"
+    ],
+    "store_url": "https://store.steampowered.com/app/1794680/",
+    "steam_app_id": 1794680,
+    "release_year": 2022
+  },
+  {
+    "id": 44,
+    "title": "Slay the Spire",
+    "genres": [
+      "Deckbuilding",
+      "Roguelike",
+      "Strategy"
+    ],
+    "description": "Climb a dangerous tower by building a deck of cards, making tactical decisions and defeating unusual enemies.",
+    "mechanics": [
+      "Deckbuilding",
+      "Turn-Based Combat",
+      "Strategy",
+      "Resource Management"
+    ],
+    "mood": [
+      "Strategic",
+      "Challenging",
+      "Mysterious"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch",
+      "Mobile"
+    ],
+    "store_url": "https://store.steampowered.com/app/646570/",
+    "steam_app_id": 646570,
+    "release_year": 2019
+  },
+  {
+    "id": 45,
+    "title": "Balatro",
+    "genres": [
+      "Card Game",
+      "Roguelike",
+      "Strategy"
+    ],
+    "description": "Create powerful poker-inspired combinations using unusual cards, jokers and multipliers to reach increasingly difficult scores.",
+    "mechanics": [
+      "Deckbuilding",
+      "Card Strategy",
+      "Combo Building",
+      "Score Optimization"
+    ],
+    "mood": [
+      "Addictive",
+      "Clever",
+      "Playful"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch",
+      "Mobile"
+    ],
+    "store_url": "https://store.steampowered.com/app/2379780/",
+    "steam_app_id": 2379780,
+    "release_year": 2024
+  },
+  {
+    "id": 46,
+    "title": "Hollow Knight: Silksong",
+    "genres": [
+      "Metroidvania",
+      "Action",
+      "Platformer"
+    ],
+    "description": "Explore a mysterious kingdom as Hornet, mastering agile combat and navigating dangerous environments.",
+    "mechanics": [
+      "Exploration",
+      "Combat",
+      "Platforming",
+      "Boss Battles"
+    ],
+    "mood": [
+      "Mysterious",
+      "Atmospheric",
+      "Challenging"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/1030300/",
+    "steam_app_id": 1030300,
+    "release_year": 2025
+  },
+  {
+    "id": 47,
+    "title": "Celeste",
+    "genres": [
+      "Platformer",
+      "Indie",
+      "Adventure"
+    ],
+    "description": "Climb a challenging mountain while overcoming difficult platforming sections and exploring a deeply personal story.",
+    "mechanics": [
+      "Precision Platforming",
+      "Puzzle Solving",
+      "Storytelling"
+    ],
+    "mood": [
+      "Emotional",
+      "Challenging",
+      "Reflective"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/504230/",
+    "steam_app_id": 504230,
+    "release_year": 2018
+  },
+  {
+    "id": 48,
+    "title": "Cuphead",
+    "genres": [
+      "Run and Gun",
+      "Platformer",
+      "Action"
+    ],
+    "description": "Battle imaginative cartoon bosses using precise shooting, dodging and platforming skills.",
+    "mechanics": [
+      "Boss Battles",
+      "Shooting",
+      "Platforming",
+      "Dodging"
+    ],
+    "mood": [
+      "Energetic",
+      "Challenging",
+      "Whimsical"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/268910/",
+    "steam_app_id": 268910,
+    "release_year": 2017
+  },
+  {
+    "id": 49,
+    "title": "Ori and the Blind Forest",
+    "genres": [
+      "Platformer",
+      "Metroidvania",
+      "Adventure"
+    ],
+    "description": "Journey through a beautiful forest as Ori, restoring nature while overcoming environmental challenges.",
+    "mechanics": [
+      "Exploration",
+      "Platforming",
+      "Puzzle Solving",
+      "Movement Abilities"
+    ],
+    "mood": [
+      "Emotional",
+      "Magical",
+      "Beautiful"
+    ],
+    "platforms": [
+      "PC",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/261570/",
+    "steam_app_id": 261570,
+    "release_year": 2015
+  },
+  {
+    "id": 50,
+    "title": "Journey",
+    "genres": [
+      "Adventure",
+      "Exploration",
+      "Indie"
+    ],
+    "description": "Travel across a vast desert towards a distant mountain in a visually striking and wordless adventure.",
+    "mechanics": [
+      "Exploration",
+      "Discovery",
+      "Gliding",
+      "Cooperative Encounters"
+    ],
+    "mood": [
+      "Peaceful",
+      "Emotional",
+      "Wonder-filled"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "store_url": "https://store.steampowered.com/app/638230/",
+    "steam_app_id": 638230,
+    "release_year": 2020
+  },
+  {
+    "id": 51,
+    "title": "ABZU",
+    "genres": [
+      "Adventure",
+      "Exploration",
+      "Simulation"
+    ],
+    "description": "Dive into a vibrant underwater world filled with marine life, ancient ruins and beautiful ocean environments.",
+    "mechanics": [
+      "Underwater Exploration",
+      "Swimming",
+      "Discovery",
+      "Environmental Interaction"
+    ],
+    "mood": [
+      "Peaceful",
+      "Beautiful",
+      "Meditative"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/384190/",
+    "steam_app_id": 384190,
+    "release_year": 2016
+  },
+  {
+    "id": 52,
+    "title": "The Witness",
+    "genres": [
+      "Puzzle",
+      "Exploration",
+      "Adventure"
+    ],
+    "description": "Explore a mysterious island filled with intricate line puzzles that gradually reveal its underlying rules.",
+    "mechanics": [
+      "Puzzle Solving",
+      "Observation",
+      "Exploration",
+      "Pattern Recognition"
+    ],
+    "mood": [
+      "Mysterious",
+      "Contemplative",
+      "Challenging"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "store_url": "https://store.steampowered.com/app/210970/",
+    "steam_app_id": 210970,
+    "release_year": 2016
+  },
+  {
+    "id": 53,
+    "title": "Return of the Obra Dinn",
+    "genres": [
+      "Mystery",
+      "Puzzle",
+      "Adventure"
+    ],
+    "description": "Investigate a lost merchant ship and determine the fate of its crew using clues and deduction.",
+    "mechanics": [
+      "Investigation",
+      "Deduction",
+      "Observation",
+      "Puzzle Solving"
+    ],
+    "mood": [
+      "Mysterious",
+      "Atmospheric",
+      "Thought-provoking"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/653530/",
+    "steam_app_id": 653530,
+    "release_year": 2018
+  },
+  {
+    "id": 54,
+    "title": "Chants of Sennaar",
+    "genres": [
+      "Puzzle",
+      "Adventure",
+      "Indie"
+    ],
+    "description": "Explore a mysterious tower and decipher the languages of different civilizations to reconnect their worlds.",
+    "mechanics": [
+      "Language Decoding",
+      "Puzzle Solving",
+      "Exploration",
+      "Observation"
+    ],
+    "mood": [
+      "Mysterious",
+      "Clever",
+      "Reflective"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/1931770/",
+    "steam_app_id": 1931770,
+    "release_year": 2023
+  },
+  {
+    "id": 55,
+    "title": "Tunic",
+    "genres": [
+      "Action-Adventure",
+      "Puzzle",
+      "Indie"
+    ],
+    "description": "Explore a mysterious world as a small fox, uncovering secrets, hidden paths and an ancient instruction manual.",
+    "mechanics": [
+      "Exploration",
+      "Combat",
+      "Puzzle Solving",
+      "Discovery"
+    ],
+    "mood": [
+      "Mysterious",
+      "Adventurous",
+      "Challenging"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/553420/",
+    "steam_app_id": 553420,
+    "release_year": 2022
+  },
+  {
+    "id": 56,
+    "title": "Cocoon",
+    "genres": [
+      "Puzzle",
+      "Adventure",
+      "Indie"
+    ],
+    "description": "Solve interconnected environmental puzzles by carrying entire worlds inside orbs and travelling between dimensions.",
+    "mechanics": [
+      "Puzzle Solving",
+      "World Manipulation",
+      "Exploration",
+      "Problem Solving"
+    ],
+    "mood": [
+      "Mysterious",
+      "Surreal",
+      "Clever"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/1497440/",
+    "steam_app_id": 1497440,
+    "release_year": 2023
+  },
+  {
+    "id": 57,
+    "title": "The Talos Principle 2",
+    "genres": [
+      "Puzzle",
+      "Sci-Fi",
+      "Adventure"
+    ],
+    "description": "Solve elaborate philosophical puzzles in a world inhabited by intelligent robots exploring the nature of consciousness.",
+    "mechanics": [
+      "Puzzle Solving",
+      "Logic",
+      "Exploration",
+      "Problem Solving"
+    ],
+    "mood": [
+      "Thought-provoking",
+      "Mysterious",
+      "Philosophical"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "store_url": "https://store.steampowered.com/app/835960/",
+    "steam_app_id": 835960,
+    "release_year": 2023
+  },
+  {
+    "id": 58,
+    "title": "Inscryption",
+    "genres": [
+      "Card Game",
+      "Horror",
+      "Puzzle"
+    ],
+    "description": "Play a strange card game inside a mysterious cabin where the rules, environment and story keep changing.",
+    "mechanics": [
+      "Deckbuilding",
+      "Puzzle Solving",
+      "Strategy",
+      "Exploration"
+    ],
+    "mood": [
+      "Unsettling",
+      "Mysterious",
+      "Dark"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/1092790/",
+    "steam_app_id": 1092790,
+    "release_year": 2021
+  },
+  {
+    "id": 59,
+    "title": "Little Nightmares",
+    "genres": [
+      "Horror",
+      "Puzzle",
+      "Platformer"
+    ],
+    "description": "Escape a disturbing world filled with oversized creatures and unsettling environments as a small vulnerable character.",
+    "mechanics": [
+      "Stealth",
+      "Platforming",
+      "Puzzle Solving",
+      "Exploration"
+    ],
+    "mood": [
+      "Creepy",
+      "Dark",
+      "Suspenseful"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/424840/",
+    "steam_app_id": 424840,
+    "release_year": 2017
+  },
+  {
+    "id": 60,
+    "title": "Little Nightmares II",
+    "genres": [
+      "Horror",
+      "Adventure",
+      "Puzzle"
+    ],
+    "description": "Navigate frightening environments alongside a companion while escaping monstrous inhabitants and uncovering disturbing secrets.",
+    "mechanics": [
+      "Stealth",
+      "Platforming",
+      "Puzzle Solving",
+      "Exploration"
+    ],
+    "mood": [
+      "Creepy",
+      "Atmospheric",
+      "Suspenseful"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/860510/",
+    "steam_app_id": 860510,
+    "release_year": 2021
+  },
+  {
+    "id": 61,
+    "title": "Amnesia: The Dark Descent",
+    "genres": [
+      "Survival Horror",
+      "Adventure",
+      "Indie"
+    ],
+    "description": "Explore a dark castle while avoiding terrifying creatures and uncovering fragments of a disturbing past.",
+    "mechanics": [
+      "Stealth",
+      "Exploration",
+      "Puzzle Solving",
+      "Survival"
+    ],
+    "mood": [
+      "Terrifying",
+      "Dark",
+      "Claustrophobic"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "store_url": "https://store.steampowered.com/app/57300/",
+    "steam_app_id": 57300,
+    "release_year": 2010
+  },
+  {
+    "id": 62,
+    "title": "SOMA",
+    "genres": [
+      "Survival Horror",
+      "Sci-Fi",
+      "Adventure"
+    ],
+    "description": "Investigate an underwater research facility where machines display human consciousness and reality becomes uncertain.",
+    "mechanics": [
+      "Exploration",
+      "Investigation",
+      "Stealth",
+      "Storytelling"
+    ],
+    "mood": [
+      "Existential",
+      "Unsettling",
+      "Atmospheric"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "store_url": "https://store.steampowered.com/app/282140/",
+    "steam_app_id": 282140,
+    "release_year": 2015
+  },
+  {
+    "id": 63,
+    "title": "Alien: Isolation",
+    "genres": [
+      "Survival Horror",
+      "Sci-Fi",
+      "Stealth"
+    ],
+    "description": "Survive aboard a space station while being hunted by a dangerous alien creature that adapts to your behaviour.",
+    "mechanics": [
+      "Stealth",
+      "Resource Management",
+      "Exploration",
+      "Survival"
+    ],
+    "mood": [
+      "Tense",
+      "Terrifying",
+      "Isolated"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/214490/",
+    "steam_app_id": 214490,
+    "release_year": 2014
+  },
+  {
+    "id": 64,
+    "title": "Phasmophobia",
+    "genres": [
+      "Horror",
+      "Cooperative",
+      "Investigation"
+    ],
+    "description": "Investigate haunted locations with friends, collecting evidence to identify supernatural entities.",
+    "mechanics": [
+      "Investigation",
+      "Cooperative Play",
+      "Evidence Collection",
+      "Equipment Management"
+    ],
+    "mood": [
+      "Terrifying",
+      "Suspenseful",
+      "Social"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "store_url": "https://store.steampowered.com/app/739630/",
+    "steam_app_id": 739630,
+    "release_year": 2020
+  },
+  {
+    "id": 65,
+    "title": "Resident Evil 4",
+    "genres": [
+      "Survival Horror",
+      "Action",
+      "Adventure"
+    ],
+    "description": "Rescue a missing person from a remote village while fighting dangerous enemies and uncovering a sinister conspiracy.",
+    "mechanics": [
+      "Combat",
+      "Resource Management",
+      "Exploration",
+      "Puzzle Solving"
+    ],
+    "mood": [
+      "Tense",
+      "Dark",
+      "Intense"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/2050650/",
+    "steam_app_id": 2050650,
+    "release_year": 2023
+  },
+  {
+    "id": 66,
+    "title": "Dead by Daylight",
+    "genres": [
+      "Horror",
+      "Multiplayer",
+      "Survival"
+    ],
+    "description": "Play as survivors trying to escape a deadly trial or as a supernatural killer hunting them down.",
+    "mechanics": [
+      "Stealth",
+      "Chase",
+      "Teamwork",
+      "Survival"
+    ],
+    "mood": [
+      "Tense",
+      "Terrifying",
+      "Competitive"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch",
+      "Mobile"
+    ],
+    "store_url": "https://store.steampowered.com/app/381210/",
+    "steam_app_id": 381210,
+    "release_year": 2016
+  },
+  {
+    "id": 67,
+    "title": "The Last of Us Part I",
+    "genres": [
+      "Action-Adventure",
+      "Survival",
+      "Drama"
+    ],
+    "description": "Travel across a post-apocalyptic world with a young companion while surviving infected creatures and hostile groups.",
+    "mechanics": [
+      "Exploration",
+      "Stealth",
+      "Combat",
+      "Resource Management"
+    ],
+    "mood": [
+      "Emotional",
+      "Dark",
+      "Cinematic"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "store_url": "https://store.steampowered.com/app/1888930/",
+    "steam_app_id": 1888930,
+    "release_year": 2023
+  },
+  {
+    "id": 68,
+    "title": "A Plague Tale: Innocence",
+    "genres": [
+      "Adventure",
+      "Stealth",
+      "Narrative"
+    ],
+    "description": "Follow two siblings through a plague-ravaged medieval world while avoiding soldiers and swarms of rats.",
+    "mechanics": [
+      "Stealth",
+      "Puzzle Solving",
+      "Crafting",
+      "Storytelling"
+    ],
+    "mood": [
+      "Emotional",
+      "Dark",
+      "Atmospheric"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/752590/",
+    "steam_app_id": 752590,
+    "release_year": 2019
+  },
+  {
+    "id": 69,
+    "title": "A Plague Tale: Requiem",
+    "genres": [
+      "Adventure",
+      "Stealth",
+      "Narrative"
+    ],
+    "description": "Continue the journey of two siblings as they search for hope in a dangerous world filled with disease and supernatural threats.",
+    "mechanics": [
+      "Stealth",
+      "Puzzle Solving",
+      "Combat",
+      "Exploration"
+    ],
+    "mood": [
+      "Emotional",
+      "Dark",
+      "Cinematic"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/1182900/",
+    "steam_app_id": 1182900,
+    "release_year": 2022
+  },
+  {
+    "id": 70,
+    "title": "Mass Effect Legendary Edition",
+    "genres": [
+      "RPG",
+      "Sci-Fi",
+      "Action"
+    ],
+    "description": "Lead a crew across the galaxy, making consequential decisions and building relationships during an interstellar conflict.",
+    "mechanics": [
+      "Exploration",
+      "Combat",
+      "Dialogue Choices",
+      "Character Progression"
+    ],
+    "mood": [
+      "Epic",
+      "Futuristic",
+      "Immersive"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "store_url": "https://store.steampowered.com/app/1328670/",
+    "steam_app_id": 1328670,
+    "release_year": 2021
+  },
+  {
+    "id": 71,
+    "title": "Dragon Age: Inquisition",
+    "genres": [
+      "RPG",
+      "Fantasy",
+      "Open World"
+    ],
+    "description": "Lead an organization tasked with restoring order to a fantasy world threatened by a mysterious magical catastrophe.",
+    "mechanics": [
+      "Exploration",
+      "Combat",
+      "Party Management",
+      "Questing"
+    ],
+    "mood": [
+      "Epic",
+      "Magical",
+      "Political"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "store_url": "https://store.steampowered.com/app/1222690/",
+    "steam_app_id": 1222690,
+    "release_year": 2020
+  },
+  {
+    "id": 72,
+    "title": "Baldur's Gate 3",
+    "genres": [
+      "RPG",
+      "Fantasy",
+      "Turn-Based Strategy"
+    ],
+    "description": "Gather a party of adventurers, make consequential choices and explore a detailed fantasy world shaped by your decisions.",
+    "mechanics": [
+      "Turn-Based Combat",
+      "Dialogue Choices",
+      "Character Building",
+      "Exploration"
+    ],
+    "mood": [
+      "Immersive",
+      "Epic",
+      "Strategic"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "store_url": "https://store.steampowered.com/app/1086940/",
+    "steam_app_id": 1086940,
+    "release_year": 2023
+  },
+  {
+    "id": 73,
+    "title": "Divinity: Original Sin 2",
+    "genres": [
+      "RPG",
+      "Fantasy",
+      "Turn-Based Strategy"
+    ],
+    "description": "Explore a reactive fantasy world where tactical combat and player choices shape an unfolding story.",
+    "mechanics": [
+      "Turn-Based Combat",
+      "Exploration",
+      "Character Building",
+      "Dialogue Choices"
+    ],
+    "mood": [
+      "Strategic",
+      "Immersive",
+      "Magical"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ]
+  },
+  {
+    "id": 74,
+    "title": "Persona 5 Royal",
+    "genres": [
+      "RPG",
+      "Turn-Based",
+      "Social Simulation"
+    ],
+    "description": "Live a double life as a student and supernatural thief while building friendships and changing corrupt hearts.",
+    "mechanics": [
+      "Turn-Based Combat",
+      "Social Simulation",
+      "Dungeon Crawling",
+      "Time Management"
+    ],
+    "mood": [
+      "Stylish",
+      "Emotional",
+      "Futuristic"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/1687950/",
+    "steam_app_id": 1687950,
+    "release_year": 2022
+  },
+  {
+    "id": 75,
+    "title": "Final Fantasy VII Remake Intergrade",
+    "genres": [
+      "Action RPG",
+      "Fantasy",
+      "Adventure"
+    ],
+    "description": "Experience a reimagined story of a mercenary caught in a conflict involving a powerful corporation and a planet's energy.",
+    "mechanics": [
+      "Combat",
+      "Exploration",
+      "Character Progression",
+      "Storytelling"
+    ],
+    "mood": [
+      "Epic",
+      "Emotional",
+      "Cinematic"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Nintendo Switch 2"
+    ],
+    "store_url": "https://store.steampowered.com/app/1462040/",
+    "steam_app_id": 1462040,
+    "release_year": 2022
+  },
+  {
+    "id": 76,
+    "title": "Final Fantasy XV",
+    "genres": [
+      "Action RPG",
+      "Open World",
+      "Fantasy"
+    ],
+    "description": "Travel with a group of friends across a vast world filled with monsters, quests and memorable journeys.",
+    "mechanics": [
+      "Exploration",
+      "Combat",
+      "Driving",
+      "Character Progression"
+    ],
+    "mood": [
+      "Emotional",
+      "Adventurous",
+      "Epic"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ]
+  },
+  {
+    "id": 77,
+    "title": "Kingdom Come: Deliverance",
+    "genres": [
+      "RPG",
+      "Open World",
+      "Historical"
+    ],
+    "description": "Experience a realistic medieval world through the eyes of a young man seeking revenge and purpose.",
+    "mechanics": [
+      "Exploration",
+      "Sword Combat",
+      "Crafting",
+      "Dialogue Choices"
+    ],
+    "mood": [
+      "Grounded",
+      "Immersive",
+      "Challenging"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "store_url": "https://store.steampowered.com/app/379430/",
+    "steam_app_id": 379430,
+    "release_year": 2018
+  },
+  {
+    "id": 78,
+    "title": "Kingdom Come: Deliverance II",
+    "genres": [
+      "RPG",
+      "Open World",
+      "Historical"
+    ],
+    "description": "Continue a medieval adventure filled with political intrigue, detailed environments and consequential decisions.",
+    "mechanics": [
+      "Exploration",
+      "Sword Combat",
+      "Questing",
+      "Dialogue Choices"
+    ],
+    "mood": [
+      "Immersive",
+      "Grounded",
+      "Adventurous"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "store_url": "https://store.steampowered.com/app/1771300/",
+    "steam_app_id": 1771300,
+    "release_year": 2025
+  },
+  {
+    "id": 79,
+    "title": "Hogwarts Legacy",
+    "genres": [
+      "Action RPG",
+      "Open World",
+      "Fantasy"
+    ],
+    "description": "Attend a magical school, learn spells and explore a fantasy world filled with hidden secrets and magical creatures.",
+    "mechanics": [
+      "Exploration",
+      "Magic Combat",
+      "Character Customization",
+      "Questing"
+    ],
+    "mood": [
+      "Magical",
+      "Wonder-filled",
+      "Adventurous"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/990080/",
+    "steam_app_id": 990080,
+    "release_year": 2023
+  },
+  {
+    "id": 80,
+    "title": "Ghost of Tsushima",
+    "genres": [
+      "Action-Adventure",
+      "Open World",
+      "Historical"
+    ],
+    "description": "Explore feudal Japan as a samurai defending the island of Tsushima during a Mongol invasion.",
+    "mechanics": [
+      "Sword Combat",
+      "Stealth",
+      "Exploration",
+      "Horse Riding"
+    ],
+    "mood": [
+      "Cinematic",
+      "Beautiful",
+      "Epic"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ]
+  },
+  {
+    "id": 81,
+    "title": "Assassin's Creed Odyssey",
+    "genres": [
+      "Action RPG",
+      "Open World",
+      "Historical"
+    ],
+    "description": "Explore ancient Greece, sail across the Aegean Sea and shape the journey of a mercenary through branching choices.",
+    "mechanics": [
+      "Exploration",
+      "Naval Combat",
+      "Stealth",
+      "Character Progression"
+    ],
+    "mood": [
+      "Adventurous",
+      "Epic",
+      "Historical"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/812140/",
+    "steam_app_id": 812140,
+    "release_year": 2018
+  },
+  {
+    "id": 82,
+    "title": "Assassin's Creed Valhalla",
+    "genres": [
+      "Action RPG",
+      "Open World",
+      "Historical"
+    ],
+    "description": "Lead a Viking settlement through a sprawling adventure of exploration, raids and political alliances.",
+    "mechanics": [
+      "Exploration",
+      "Combat",
+      "Raiding",
+      "Settlement Building"
+    ],
+    "mood": [
+      "Epic",
+      "Atmospheric",
+      "Adventurous"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "store_url": "https://store.steampowered.com/app/2208920/",
+    "steam_app_id": 2208920,
+    "release_year": 2022
+  },
+  {
+    "id": 83,
+    "title": "Horizon Zero Dawn",
+    "genres": [
+      "Action RPG",
+      "Open World",
+      "Sci-Fi"
+    ],
+    "description": "Explore a post-apocalyptic world where nature has reclaimed civilization and robotic creatures roam the wilderness.",
+    "mechanics": [
+      "Exploration",
+      "Archery Combat",
+      "Crafting",
+      "Investigation"
+    ],
+    "mood": [
+      "Mysterious",
+      "Beautiful",
+      "Adventurous"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ]
+  },
+  {
+    "id": 84,
+    "title": "Horizon Forbidden West",
+    "genres": [
+      "Action RPG",
+      "Open World",
+      "Sci-Fi"
+    ],
+    "description": "Journey through a lush post-apocalyptic world filled with robotic wildlife, ancient technology and new mysteries.",
+    "mechanics": [
+      "Exploration",
+      "Combat",
+      "Crafting",
+      "Underwater Exploration"
+    ],
+    "mood": [
+      "Wonder-filled",
+      "Mysterious",
+      "Epic"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ]
+  },
+  {
+    "id": 85,
+    "title": "Marvel's Spider-Man Remastered",
+    "genres": [
+      "Action-Adventure",
+      "Open World",
+      "Superhero"
+    ],
+    "description": "Swing through New York City, fight crime and experience a superhero story filled with action and personal relationships.",
+    "mechanics": [
+      "Traversal",
+      "Combat",
+      "Exploration",
+      "Stealth"
+    ],
+    "mood": [
+      "Energetic",
+      "Cinematic",
+      "Heroic"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "store_url": "https://store.steampowered.com/app/1817070/",
+    "steam_app_id": 1817070,
+    "release_year": 2022
+  },
+  {
+    "id": 86,
+    "title": "Batman: Arkham Knight",
+    "genres": [
+      "Action-Adventure",
+      "Open World",
+      "Superhero"
+    ],
+    "description": "Protect Gotham City using detective skills, stealth tactics and combat while confronting a dangerous new threat.",
+    "mechanics": [
+      "Stealth",
+      "Combat",
+      "Investigation",
+      "Traversal"
+    ],
+    "mood": [
+      "Dark",
+      "Cinematic",
+      "Intense"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "store_url": "https://store.steampowered.com/app/208650/",
+    "steam_app_id": 208650,
+    "release_year": 2015
+  },
+  {
+    "id": 87,
+    "title": "Middle-earth: Shadow of Mordor",
+    "genres": [
+      "Action RPG",
+      "Open World",
+      "Fantasy"
+    ],
+    "description": "Fight through Mordor using stealth and combat while building rivalries with an evolving enemy hierarchy.",
+    "mechanics": [
+      "Combat",
+      "Stealth",
+      "Exploration",
+      "Character Progression"
+    ],
+    "mood": [
+      "Dark",
+      "Epic",
+      "Adventurous"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "store_url": "https://store.steampowered.com/app/241930/",
+    "steam_app_id": 241930,
+    "release_year": 2014
+  },
+  {
+    "id": 88,
+    "title": "Dying Light",
+    "genres": [
+      "Survival Horror",
+      "Open World",
+      "Action"
+    ],
+    "description": "Explore a zombie-infested city, scavenge supplies and use parkour to survive increasingly dangerous nights.",
+    "mechanics": [
+      "Parkour",
+      "Combat",
+      "Crafting",
+      "Exploration",
+      "Survival"
+    ],
+    "mood": [
+      "Tense",
+      "Intense",
+      "Atmospheric"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "store_url": "https://store.steampowered.com/app/239140/",
+    "steam_app_id": 239140,
+    "release_year": 2015
+  },
+  {
+    "id": 89,
+    "title": "Days Gone",
+    "genres": [
+      "Action-Adventure",
+      "Open World",
+      "Survival"
+    ],
+    "description": "Travel across a dangerous post-apocalyptic wilderness while surviving hordes of infected creatures and searching for answers.",
+    "mechanics": [
+      "Motorcycle Riding",
+      "Combat",
+      "Crafting",
+      "Exploration",
+      "Survival"
+    ],
+    "mood": [
+      "Dark",
+      "Emotional",
+      "Tense"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "store_url": "https://store.steampowered.com/app/1259420/",
+    "steam_app_id": 1259420,
+    "release_year": 2021
+  },
+  {
+    "id": 90,
+    "title": "Mad Max",
+    "genres": [
+      "Action-Adventure",
+      "Open World",
+      "Combat"
+    ],
+    "description": "Survive in a brutal desert wasteland by upgrading a vehicle, fighting enemies and exploring hostile settlements.",
+    "mechanics": [
+      "Vehicle Combat",
+      "Exploration",
+      "Resource Gathering",
+      "Melee Combat"
+    ],
+    "mood": [
+      "Harsh",
+      "Desolate",
+      "Adventurous"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "store_url": "https://store.steampowered.com/app/234140/",
+    "steam_app_id": 234140,
+    "release_year": 2015
+  },
+  {
+    "id": 91,
+    "title": "Watch Dogs 2",
+    "genres": [
+      "Action-Adventure",
+      "Open World",
+      "Stealth"
+    ],
+    "description": "Explore a modern city as a hacker using technology, gadgets and creative tactics to expose corruption.",
+    "mechanics": [
+      "Hacking",
+      "Stealth",
+      "Exploration",
+      "Driving",
+      "Combat"
+    ],
+    "mood": [
+      "Playful",
+      "Rebellious",
+      "Futuristic"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "store_url": "https://store.steampowered.com/app/447040/",
+    "steam_app_id": 447040,
+    "release_year": 2016
+  },
+  {
+    "id": 92,
+    "title": "Grand Theft Auto V",
+    "genres": [
+      "Action-Adventure",
+      "Open World",
+      "Crime"
+    ],
+    "description": "Explore a sprawling modern city through the lives of three criminals involved in dangerous heists and personal conflicts.",
+    "mechanics": [
+      "Driving",
+      "Shooting",
+      "Exploration",
+      "Heist Planning"
+    ],
+    "mood": [
+      "Chaotic",
+      "Cinematic",
+      "Satirical"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ]
+  },
+  {
+    "id": 93,
+    "title": "Sleeping Dogs",
+    "genres": [
+      "Action-Adventure",
+      "Open World",
+      "Crime"
+    ],
+    "description": "Play as an undercover police officer infiltrating criminal organizations in a detailed recreation of Hong Kong.",
+    "mechanics": [
+      "Martial Arts Combat",
+      "Driving",
+      "Investigation",
+      "Stealth"
+    ],
+    "mood": [
+      "Cinematic",
+      "Intense",
+      "Urban"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "store_url": "https://store.steampowered.com/app/202170/",
+    "steam_app_id": 202170
+  },
+  {
+    "id": 94,
+    "title": "Forza Horizon 5",
+    "genres": [
+      "Racing",
+      "Open World",
+      "Sports"
+    ],
+    "description": "Race through a vibrant recreation of Mexico featuring diverse landscapes, cars and large driving events.",
+    "mechanics": [
+      "Driving",
+      "Car Customization",
+      "Exploration",
+      "Racing"
+    ],
+    "mood": [
+      "Energetic",
+      "Colourful",
+      "Exciting"
+    ],
+    "platforms": [
+      "PC",
+      "Xbox",
+      "PlayStation"
+    ],
+    "store_url": "https://store.steampowered.com/app/1551360/",
+    "steam_app_id": 1551360,
+    "release_year": 2021
+  },
+  {
+    "id": 95,
+    "title": "Euro Truck Simulator 2",
+    "genres": [
+      "Simulation",
+      "Driving",
+      "Management"
+    ],
+    "description": "Drive trucks across European roads, deliver cargo and gradually build a successful transport business.",
+    "mechanics": [
+      "Driving",
+      "Route Planning",
+      "Business Management",
+      "Vehicle Customization"
+    ],
+    "mood": [
+      "Relaxing",
+      "Immersive",
+      "Peaceful"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "store_url": "https://store.steampowered.com/app/227300/",
+    "steam_app_id": 227300,
+    "release_year": 2012
+  },
+  {
+    "id": 96,
+    "title": "Microsoft Flight Simulator",
+    "genres": [
+      "Simulation",
+      "Flight",
+      "Exploration"
+    ],
+    "description": "Fly detailed aircraft across a realistic recreation of Earth with dynamic weather and authentic environments.",
+    "mechanics": [
+      "Flight Controls",
+      "Navigation",
+      "Exploration",
+      "Weather Simulation"
+    ],
+    "mood": [
+      "Immersive",
+      "Peaceful",
+      "Wonder-filled"
+    ],
+    "platforms": [
+      "PC",
+      "Xbox"
+    ]
+  },
+  {
+    "id": 97,
+    "title": "Kerbal Space Program",
+    "genres": [
+      "Simulation",
+      "Strategy",
+      "Sandbox"
+    ],
+    "description": "Design rockets, launch missions and manage a space program while learning through physics-based experimentation.",
+    "mechanics": [
+      "Rocket Building",
+      "Physics Simulation",
+      "Resource Management",
+      "Exploration"
+    ],
+    "mood": [
+      "Creative",
+      "Challenging",
+      "Educational"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "store_url": "https://store.steampowered.com/app/220200/",
+    "steam_app_id": 220200,
+    "release_year": 2015
+  },
+  {
+    "id": 98,
+    "title": "Factorio",
+    "genres": [
+      "Strategy",
+      "Simulation",
+      "Automation"
+    ],
+    "description": "Build an expanding industrial factory by mining resources, automating production and defending against alien creatures.",
+    "mechanics": [
+      "Automation",
+      "Factory Building",
+      "Resource Management",
+      "Logistics"
+    ],
+    "mood": [
+      "Strategic",
+      "Creative",
+      "Challenging"
+    ],
+    "platforms": [
+      "PC",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/427520/",
+    "steam_app_id": 427520,
+    "release_year": 2020
+  },
+  {
+    "id": 99,
+    "title": "Satisfactory",
+    "genres": [
+      "Simulation",
+      "Automation",
+      "Open World"
+    ],
+    "description": "Explore an alien planet and construct massive interconnected factories to automate increasingly complex production chains.",
+    "mechanics": [
+      "Exploration",
+      "Factory Building",
+      "Automation",
+      "Resource Gathering"
+    ],
+    "mood": [
+      "Creative",
+      "Immersive",
+      "Satisfying"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "store_url": "https://store.steampowered.com/app/526870/",
+    "steam_app_id": 526870,
+    "release_year": 2024
+  },
+  {
+    "id": 100,
+    "title": "RimWorld",
+    "genres": [
+      "Colony Simulation",
+      "Strategy",
+      "Survival"
+    ],
+    "description": "Manage a group of survivors building a colony on a distant planet while responding to unpredictable events.",
+    "mechanics": [
+      "Colony Management",
+      "Resource Management",
+      "Building",
+      "Survival"
+    ],
+    "mood": [
+      "Emergent",
+      "Challenging",
+      "Strategic"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "store_url": "https://store.steampowered.com/app/294100/",
+    "steam_app_id": 294100,
+    "release_year": 2018
+  },
+  {
+    "id": 101,
+    "title": "Oxygen Not Included",
+    "genres": [
+      "Colony Simulation",
+      "Strategy",
+      "Survival"
+    ],
+    "description": "Manage a group of colonists living underground while balancing oxygen, temperature, food and complex systems.",
+    "mechanics": [
+      "Resource Management",
+      "Base Building",
+      "Simulation",
+      "Problem Solving"
+    ],
+    "mood": [
+      "Strategic",
+      "Challenging",
+      "Creative"
+    ],
+    "platforms": [
+      "PC"
+    ],
+    "store_url": "https://store.steampowered.com/app/457140/",
+    "steam_app_id": 457140,
+    "release_year": 2019
+  },
+  {
+    "id": 102,
+    "title": "Frostpunk",
+    "genres": [
+      "City Builder",
+      "Strategy",
+      "Survival"
+    ],
+    "description": "Lead the last surviving city in a frozen world and make difficult decisions to keep its people alive.",
+    "mechanics": [
+      "City Building",
+      "Resource Management",
+      "Decision Making",
+      "Survival"
+    ],
+    "mood": [
+      "Bleak",
+      "Tense",
+      "Thought-provoking"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "store_url": "https://store.steampowered.com/app/323190/",
+    "steam_app_id": 323190,
+    "release_year": 2018
+  },
+  {
+    "id": 103,
+    "title": "Cities: Skylines",
+    "genres": [
+      "City Builder",
+      "Simulation",
+      "Strategy"
+    ],
+    "description": "Design and manage a growing city by planning roads, public services, transport and urban infrastructure.",
+    "mechanics": [
+      "City Planning",
+      "Traffic Management",
+      "Resource Management",
+      "Building"
+    ],
+    "mood": [
+      "Creative",
+      "Strategic",
+      "Relaxing"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "store_url": "https://store.steampowered.com/app/255710/",
+    "steam_app_id": 255710,
+    "release_year": 2015
+  },
+  {
+    "id": 104,
+    "title": "Civilization VI",
+    "genres": [
+      "Strategy",
+      "Turn-Based",
+      "Historical"
+    ],
+    "description": "Build an empire across history through exploration, diplomacy, scientific progress and military strategy.",
+    "mechanics": [
+      "City Building",
+      "Diplomacy",
+      "Research",
+      "Turn-Based Strategy"
+    ],
+    "mood": [
+      "Strategic",
+      "Thought-provoking",
+      "Competitive"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch",
+      "Mobile"
+    ]
+  },
+  {
+    "id": 105,
+    "title": "Age of Empires II: Definitive Edition",
+    "genres": [
+      "Real-Time Strategy",
+      "Historical",
+      "Strategy"
+    ],
+    "description": "Build civilizations, gather resources and command armies through historical campaigns and competitive battles.",
+    "mechanics": [
+      "Base Building",
+      "Resource Management",
+      "Military Strategy",
+      "Exploration"
+    ],
+    "mood": [
+      "Strategic",
+      "Competitive",
+      "Epic"
+    ],
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "store_url": "https://store.steampowered.com/app/813780/",
+    "steam_app_id": 813780,
+    "release_year": 2019
+  },
+  {
+    "id": 106,
+    "title": "Into the Breach",
+    "genres": [
+      "Turn-Based Strategy",
+      "Roguelike",
+      "Puzzle"
+    ],
+    "description": "Defend humanity from giant creatures using a small squad of powerful machines on tactical battlefields.",
+    "mechanics": [
+      "Turn-Based Combat",
+      "Positioning",
+      "Strategy",
+      "Puzzle Solving"
+    ],
+    "mood": [
+      "Strategic",
+      "Challenging",
+      "Clever"
+    ],
+    "platforms": [
+      "PC",
+      "Nintendo Switch",
+      "Mobile"
+    ],
+    "store_url": "https://store.steampowered.com/app/590380/",
+    "steam_app_id": 590380,
+    "release_year": 2018
+  },
+  {
+    "id": 107,
+    "title": "XCOM 2",
+    "genres": [
+      "Turn-Based Strategy",
+      "Sci-Fi",
+      "Tactical"
+    ],
+    "description": "Lead a resistance force fighting an alien occupation through tactical missions and squad management.",
+    "mechanics": [
+      "Turn-Based Combat",
+      "Squad Management",
+      "Base Building",
+      "Research"
+    ],
+    "mood": [
+      "Tense",
+      "Strategic",
+      "Challenging"
+    ],
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "store_url": "https://store.steampowered.com/app/268500/",
+    "steam_app_id": 268500,
+    "release_year": 2016
+  }
 ]
